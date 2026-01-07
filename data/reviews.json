@@ -1,0 +1,172 @@
+[
+  {
+    "restaurant_name": "Taj Tastes",
+    "city": "Agra",
+    "country": "India",
+    "food_name": "Chicken Korma",
+    "review_text": "A rich and aromatic Mughlai classic, Agra's chicken korma is slow-cooked in a creamy gravy of yogurt, cashews, and fragrant spices. The chicken is tender and deeply flavorful, with subtle sweetness and warmth rather than heat — perfectly reflecting the city's royal culinary heritage.",
+    "rating": "4.8",
+    "review_date": "2024-12-31",
+    "food_img": {
+      "url": "chicken-korma.jpg",
+      "description": "Rich and Aromatic Chicken Korma"
+    },
+    "country_img": {
+      "url": "india.jpg",
+      "description": "India"
+    }
+  },
+  {
+    "restaurant_name": "Bangkok Bites",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "food_name": "Pad Thai & Som Tum",
+    "review_text": "Bangkok's street food soul shines through Pad Thai and Som Tum. Pad Thai delivers a perfect balance of sweet, sour, and savory, with stir-fried rice noodles, tamarind, palm sugar, peanuts, and a touch of chili. Som Tum, the iconic green papaya salad, adds a refreshing contrast—crunchy, spicy, and tangy, bursting with lime, fish sauce, and fresh herbs.",
+    "rating": "3.1",
+    "review_date": "2024-09-09",
+    "food_img": {
+      "url": "pad-thai-and-som-tum.jpg",
+      "description": "Bangkok's street Pad Thai & Som Tum"
+    },
+    "country_img": {
+      "url": "thailand.jpg",
+      "description": "Thailand"
+    }
+  },
+  {
+    "restaurant_name": "Forbidden Feast",
+    "city": "Beijing",
+    "country": "China",
+    "food_name": "Peking Duck",
+    "review_text": "An iconic Beijing specialty, Peking duck is celebrated for its perfectly crisp skin and tender meat. Roasted until golden, the duck is traditionally served with thin pancakes, hoisin sauce, and fresh scallions, creating a rich yet balanced bite that reflects centuries of imperial Chinese cuisine.",
+    "rating": "3.7",
+    "review_date": "2025-06-09",
+    "food_img": {
+      "url": "peking-duck.jpg",
+      "description": "Golden Peking Duck"
+    },
+    "country_img": {
+      "url": "china.jpg",
+      "description": "China"
+    }
+  },
+  {
+    "restaurant_name": "Cape Flavors",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "food_name": "Grilled Salmon",
+    "review_text": "Fresh from the Atlantic, Cape Town's grilled salmon is perfectly seared, with a smoky, golden crust and tender, flaky flesh. Often served with vibrant local herbs, citrus, and seasonal vegetables, it captures the city's coastal charm and dedication to fresh, flavorful seafood.",
+    "rating": "4.6",
+    "review_date": "2024-01-06",
+    "food_img": {
+      "url": "grilled-salmon.jpg",
+      "description": "Smoky, Golden Grilled Salmon"
+    },
+    "country_img": {
+      "url": "south-africa.jpg",
+      "description": "South Africa"
+    }
+  },
+  {
+    "restaurant_name": "Lima Lounge",
+    "city": "Lima",
+    "country": "Peru",
+    "food_name": "Causa Limeña & Anticuchos",
+    "review_text": "Lima's culinary spirit shines through Causa Limeña and Anticuchos. Causa Limeña is a layered potato dish, creamy and tangy, often filled with avocado, chicken, or seafood. Anticuchos are skewered, marinated meats grilled to smoky perfection, bursting with bold, savory flavors — both dishes capturing the vibrant heart of Peruvian street and home cooking.",
+    "rating": "3.9",
+    "review_date": "2024-11-12",
+    "food_img": {
+      "url": "causa-limena-and-anticuchos.jpg",
+      "description": "Peruvian Causa Limeña & Anticuchos"
+    },
+    "country_img": {
+      "url": "peru.jpg",
+      "description": "Peru"
+    }
+  },
+  {
+    "restaurant_name": "Delicias de México",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "food_name": "Tacos",
+    "review_text": "A true taste of Mexico, tacos are small tortillas loaded with vibrant fillings—grilled meats, fresh salsa, crisp vegetables, and zesty sauces. Each bite is a perfect balance of textures and bold flavors, reflecting the country's rich street-food culture and culinary traditions.",
+    "rating": "3.5",
+    "review_date": "2024-08-18",
+    "food_img": {
+      "url": "tacos.jpg",
+      "description": "Mexican Tacos"
+    },
+    "country_img": {
+      "url": "mexico.jpg",
+      "description": "Mexico"
+    }
+  },
+  {
+    "restaurant_name": "Napoli Nibble",
+    "city": "Naples",
+    "country": "Italy",
+    "food_name": "Pizza Margherita",
+    "review_text": "A true Neapolitan classic, Pizza Margherita features a thin, soft crust topped with fresh tomato sauce, creamy mozzarella, and fragrant basil. Simple yet bursting with flavor, it's a perfect harmony of ingredients that embodies the heart of Naples' legendary pizza tradition.",
+    "rating": "4.0",
+    "review_date": "2024-12-23",
+    "food_img": {
+      "url": "pizza-margherita.jpg",
+      "description": "Naples' legendary Pizza Margherita"
+    },
+    "country_img": {
+      "url": "italy.jpg",
+      "description": "Italy"
+    }
+  },
+  {
+    "restaurant_name": "Meaty Eatery",
+    "city": "New Orleans",
+    "country": "USA",
+    "food_name": "Kebab Meat Sandwich",
+    "review_text": "In New Orleans, the kebab meat sandwich delivers bold, savory flavors with tender, spiced meat tucked inside fresh bread. Often accompanied by tangy sauces and crisp vegetables, it's a hearty, flavorful street-food favorite that reflects the city's love for vibrant, multicultural cuisine.",
+    "rating": "4.6",
+    "review_date": "2024-05-05",
+    "food_img": {
+      "url": "kebab-meat-sandwich.jpg",
+      "description": "Spicy Kebab Meat sandwich"
+    },
+    "country_img": {
+      "url": "usa.jpg",
+      "description": "United States of America"
+    }
+  },
+  {
+    "restaurant_name": "Spice of Jurong",
+    "city": "Jurong",
+    "country": "Singapore",
+    "food_name": "Chili Crab",
+    "review_text": "Singapore's iconic chili crab is a fiery, saucy seafood delight, featuring tender crab smothered in a rich, tangy tomato-and-chili sauce. Sweet, savory, and just the right amount of spice, it's a messy, hands-on dish that perfectly captures the city's bold and vibrant culinary scene.",
+    "rating": "3.1",
+    "review_date": "2024-03-15",
+    "food_img": {
+      "url": "chili-crab.jpg",
+      "description": "Singapore's Chili Crab"
+    },
+    "country_img": {
+      "url": "singapore.jpg",
+      "description": "Singapore"
+    }
+  },
+  {
+    "restaurant_name": "Tokyo Treats",
+    "city": "Tokyo",
+    "country": "Japan",
+    "food_name": "Sushi",
+    "review_text": "Tokyo's sushi is the pinnacle of precision and freshness, featuring delicate slices of fish atop perfectly seasoned rice. Each bite balances texture and flavor, showcasing the artistry and simplicity of Japanese cuisine while highlighting the city's dedication to the finest ingredients.",
+    "rating": "4.2",
+    "review_date": "2024-07-17",
+    "food_img": {
+      "url": "sushi.jpg",
+      "description": "Tokyo's finest sushi"
+    },
+    "country_img": {
+      "url": "japan.jpg",
+      "description": "Japan"
+    }
+  }
+]

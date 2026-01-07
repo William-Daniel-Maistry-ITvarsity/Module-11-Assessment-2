@@ -1,0 +1,95 @@
+body {
+  background-color: papayawhip;
+}
+
+.foodie {
+  color: aqua;
+}
+
+.fanatix {
+  color: plum;
+}
+
+#navbar a:is(:hover, :focus) {
+  color: aquamarine;
+}
+
+.anchor-target {
+  scroll-margin-top: 10rem;
+}
+
+.hero {
+  background-image: url("../images/hero--bg.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+  margin-top: 60px;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero .container {
+  z-index: 1; 
+}
+
+.hero-par {
+  max-width: 700px;
+}
+
+hr {
+  margin: 3rem 0;
+}
+
+.card-img-container {
+  height: 300px;
+}
+
+.card-img-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.rating {
+  color: goldenrod;
+}
+
+.review.location {
+  color: black;
+}
+
+.country-img {
+  transition: transform 0.5s ease;
+}
+
+.country-img:is(:hover, :focus) {
+  transform: scale(1.1);
+}
+
+.country-transparent-bg {
+  height: 25%;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1050;
+  transition: all 0.5s ease;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+footer {
+  z-index: 1000;
+}

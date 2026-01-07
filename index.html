@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieFanatix</title>
+    <link rel="stylesheet" href="fontAwesome/css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/custom.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top p-3">
+        <a href="#" class="navbar-brand"><span class="foodie">Foodie</span><span class="fanatix">Fanatix</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" title="Menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+          <div class="navbar-nav ms-auto">
+            <a href="#about" class="nav-item nav-link">About</a>
+            <a href="#reviews" class="nav-item nav-link">Reviews</a>
+            <a href="#countries" class="nav-item nav-link">Countries</a>
+            <a href="#contact" class="nav-item nav-link">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <main class="pb-5 mb-5">
+      <section class="hero d-flex align-items-center text-white py-3">
+        <div class="overlay"></div>
+        <div class="container position-relative text-center">
+          <h1 class="display-4 fw-bold">Welcome to <span class="foodie">Foodie</span><span class="fanatix">Fanatix</span></h1>
+          <p class="hero-par lead mx-auto">Join Claire, a passionate food enthusiast, as she travels around the world, reviewing the finest meals and dishes at famous dining restaurants and food outlets.</p>
+          <a href="#about" class="btn btn-primary mt-3">Get Started</a>
+        </div>
+      </section>
+      <div class="container mt-5 anchor-target" id="about">
+        <div class="row">
+          <div class="col-md-5">
+            <img src="images/food--about.jpg" alt="Food Platter" class="img-fluid mx-auto">
+          </div>
+          <div class="col-md-7">
+            <h2>About <span class="foodie">Foodie</span><span class="fanatix">Fanatix</span></h2>
+            <p class="lead">Welcome to FoodieFanatix, where every bite is an adventure! Claire, our fearless foodie explorer, travels the globe tasting everything from sizzling street snacks to gourmet masterpieces. With a fork in one hand and a passport in the other, she's on a mission to find flavors that wow, meals that tell stories, and hidden gems that every food lover should know about.</p>
+            <p class="lead">From the bustling night markets of Bangkok to cozy trattorias in Naples, Claire dives headfirst into every culinary experience. She shares honest reviews, mouth-watering photos, and insider tips, giving you a front-row seat to the world's most delicious discoveries. Every dish is more than just food—it's culture, tradition, and a little sprinkle of magic.</p>
+            <p class="lead">At FoodieFanatix, it's all about savoring life one bite at a time. Whether you're planning your next foodie adventure or just daydreaming about flavors from afar, Claire's stories, reviews, and recommendations bring the world of cuisine straight to your screen. Grab your fork, follow along, and let your taste buds travel!</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      
+      <div class="container mx-auto">
+        <h2 class="mx-auto text-center mb-5">Food Reviews</h2>
+        <div id="reviews" class="row row-cols-1 row-cols-md-3 g-4 anchor-target">
+          Loading Reviews...
+        </div>
+      </div>
+      <hr>
+      <div class="container mx-auto">
+        <h2 class="mx-auto text-center mb-5">Featured Countries</h2>
+        <div id="countries" class="row row-cols-1 row-cols-md-3 g-4 anchor-target">
+          Loading Countries...
+        </div>
+      </div>
+      <hr>
+      <div id="contact" class="container mt-5 bg-white rounded-5 p-5 anchor-target">
+        <div class="row">
+          <div class="col-md-6">
+            <img src="images/contact.jpg" alt="Travel Food" class="img-fluid mx-auto">
+          </div>
+          <div class="col-md-6 mx-auto">
+            <h2 class="text-center mb-5">Get in Touch</h2>
+            <form id="contactForm">
+              <div class="mb-4">
+                <label for="name" class="fw-bold fs-5 ms-1">Name</label>
+                <input type="text" id="name" class="form-control border-dark" placeholder="John Doe" required>
+              </div>
+              <div class="mb-4">
+                <label for="email" class="fw-bold fs-5 ms-1">Email</label>
+                <input type="email" id="email" class="form-control border-dark" placeholder="email@address.com" required>
+              </div>
+              <div class="mb-4">
+                <label for="phone" class="fw-bold fs-5 ms-1">Phone</label>
+                <input type="tel" id="phone" class="form-control border-dark" placeholder="012 345 6789" required>
+              </div>
+              <div class="mb-4">
+                <label for="message" class="fw-bold fs-5 ms-1">Message</label>
+                <textarea name="message" id="message" class="form-control border-dark" rows="5" placeholder="Enter your message" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark w-100">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+
+      <a href="#"
+          id="backToTop"
+          class="btn btn-dark rounded-circle back-to-top"
+          title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+      </a>
+    </main>
+
+
+    <footer class="position-fixed bottom-0 start-0 bg-dark text-white w-100 p-2 d-flex justify-content-center align-items-center">
+      <p class="mb-0">&copy; 2025 FoodieFanatix | All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>
